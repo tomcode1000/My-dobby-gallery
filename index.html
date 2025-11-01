@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tolu Dobby Gallery - Sentient Art Collection</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Updated Font Awesome for social media icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+</head>
+<body>
+    <header>
+        <h1>Tolu Dobby Gallery</h1>
+        <p>Walk with me on my art journey with sentient</p>
+        <!-- Social sharing buttons -->
+        <div class="social-share-header">
+            <button class="share-btn" id="shareFacebook"><i class="fab fa-facebook-f"></i> Share</button>
+            <button class="share-btn" id="shareTwitter"><i class="fab fa-x-twitter"></i> Post</button>
+            <button class="share-btn" id="sharePinterest"><i class="fab fa-pinterest-p"></i> Pin</button>
+        </div>
+    </header>
+    
+    <main>
+        <div class="gallery-container">
+            <!-- Filter controls -->
+            <div class="filter-controls">
+                <button class="filter-btn active" data-filter="all">All Artworks</button>
+                <button class="filter-btn" data-filter="favorites">Favorites</button>
+                <button class="filter-btn" data-filter="recent">Recent</button>
+            </div>
+            
+            <div class="gallery-grid" id="galleryGrid">
+                <!-- Gallery items will be dynamically added here -->
+            </div>
+        </div>
+    </main>
+    
+    <div id="modal" class="modal">
+        <span class="close">&times;</span>
+        <div class="modal-content-container">
+            <img class="modal-content" id="modalImage">
+            <div class="modal-controls">
+                <button id="prevBtn" class="nav-btn"><i class="fas fa-chevron-left"></i></button>
+                <button id="nextBtn" class="nav-btn"><i class="fas fa-chevron-right"></i></button>
+                <div class="modal-social-share">
+                    <button class="modal-share-btn" id="modalShareFacebook"><i class="fab fa-facebook-f"></i></button>
+                    <button class="modal-share-btn" id="modalShareTwitter"><i class="fab fa-x-twitter"></i></button>
+                    <button class="modal-share-btn" id="modalSharePinterest"><i class="fab fa-pinterest-p"></i></button>
+                </div>
+            </div>
+        </div>
+        <div id="caption"></div>
+    </div>
+    
+    <footer>
+        <p>© 2025 Tolu Dobby Gallery. All rights reserved.</p>
+        <div class="social-links">
+            <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="social-icon"><i class="fab fa-facebook"></i></a>
+            <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="social-icon"><i class="fab fa-pinterest"></i></a>
+        </div>
+    </footer>
+    
+    <script src="script.js"></script>
+</body>
+</html>
